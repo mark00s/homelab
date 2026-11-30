@@ -160,7 +160,7 @@ services:
   # Note: ':ro' on the socket only prevents replacing the socket file, NOT Docker API writes.
   # Container actions (start/stop) and shell stay disabled (Dozzle default) — keep it that way.
   dozzle:
-    image: amir20/dozzle:v11.4.3@sha256:244f218c876d6ed766277e71a537f34bfb2c01829e1927737e3673a8327deeb8
+    image: amir20/dozzle:v11.6.0@sha256:1c9b6b9f6b020482ad79059733b78105dd4e66e349fe451e00e140e20462fc8c
     container_name: dozzle
     restart: unless-stopped
     logging: *logging
