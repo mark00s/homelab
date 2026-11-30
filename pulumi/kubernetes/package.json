@@ -5,7 +5,7 @@
         "@types/node": "^26.0.0",
         "biome": "^0.3.3",
         "npm-check-updates": "^23.0.0",
-        "typescript": "^5.9.2"
+        "typescript": "^7.0.0"
     },
     "dependencies": {
         "@pulumi/kubernetes": "^4.23.0",
